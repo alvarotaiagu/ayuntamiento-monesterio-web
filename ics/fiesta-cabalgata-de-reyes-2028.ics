@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Monesterio//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-cabalgata-de-reyes-2026@monesterio.agenda
-DTSTAMP:20261231T131700Z
-DTSTART;VALUE=DATE:20260105
-DTEND;VALUE=DATE:20260106
+UID:fiesta-cabalgata-de-reyes-2028@monesterio.agenda
+DTSTAMP:20270101T134807Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280106
 SUMMARY:Cabalgata de Reyes
 URL:https://alvarotaiagu.github.io/ayuntamiento-monesterio-web/agenda.html#
- evento-fiesta-cabalgata-de-reyes-2026
+ evento-fiesta-cabalgata-de-reyes-2028
 END:VEVENT
 END:VCALENDAR

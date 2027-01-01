@@ -4,12 +4,12 @@ PRODID:-//Ayuntamiento de Monesterio//Agenda//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:fiesta-romeria-de-la-virgen-de-tentudia-2026@monesterio.agenda
-DTSTAMP:20261231T131700Z
-DTSTART;VALUE=DATE:20260908
-DTEND;VALUE=DATE:20260909
+UID:fiesta-romeria-de-la-virgen-de-tentudia-2028@monesterio.agenda
+DTSTAMP:20270101T134807Z
+DTSTART;VALUE=DATE:20280908
+DTEND;VALUE=DATE:20280909
 SUMMARY:Romería de la Virgen de Tentudía
 URL:https://alvarotaiagu.github.io/ayuntamiento-monesterio-web/agenda.html#
- evento-fiesta-romeria-de-la-virgen-de-tentudia-2026
+ evento-fiesta-romeria-de-la-virgen-de-tentudia-2028
 END:VEVENT
 END:VCALENDAR
